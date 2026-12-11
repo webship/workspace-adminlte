@@ -1,0 +1,9 @@
+[
+  "--add-steps bootstrap` then `--add-steps adminlte`",
+  "--install` from a sites folder",
+  "@webship-js/adminlte-steps in a container, with `bash cmd-adminlte-project.sh",
+  "` sets up webship-js with the AdminLTE pack and, beside it, the Bootstrap pack",
+  "`bash cmd-tools-testing.sh",
+  "chat's contacts, full screen and the color mode, and the Bootstrap components inside it, at https://",
+  "project whose dashboard uses AdminLTE, `bash cmd-tools-testing.sh"
+]
