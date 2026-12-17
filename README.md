@@ -2,6 +2,10 @@
 
 # @webship.co/workspace-adminlte
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-adminlte) · [GitHub](https://github.com/webship/workspace-adminlte) · [Issues](https://github.com/webship/workspace-adminlte/issues) · [Releases](https://github.com/webship/workspace-adminlte/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/adminlte) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 AdminLTE for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 serves the components demo site of the [AdminLTE step pack](https://github.com/webship/adminlte-steps)
 in a container (a made-up dashboard with AdminLTE's sidebar and its tree menu, cards with their tools,
@@ -26,7 +30,7 @@ The plugin is made from the AdminLTE plugin,
 [`@webship.co/workspace-adminlte`](https://github.com/webship/workspace-adminlte), and the Bootstrap plugin,
 [`@webship.co/workspace-bootstrap`](https://github.com/webship/workspace-bootstrap).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -35,6 +39,8 @@ bash core/scripts/plugins.sh --activate adminlte --with-needs    # plugins.admin
 bash core/scripts/plugins.sh --install adminlte                  # the builder, functions, args, AI items
 bash core/scripts/plugins.sh --configure adminlte                # nothing to configure: it has no settings of its own
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require adminlte --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -115,6 +121,10 @@ measured while the step pack's whole suite ran against it:
 | Docker Compose, Podman, Kubernetes | mail (the stack's mail catcher; a static site sends none) | 128m | 42 MiB on Docker, 37 MiB on Podman, 35 MiB on Kubernetes (kind) |
 
 A `memory:` in `core/config/plugin.adminlte.settings.yml` (`web=512m`, say) wins over these.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## The commands
 
